@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+* { font-family: 'Manrope', system-ui, sans-serif; }
+.display { font-family: 'Chakra Petch', sans-serif; }
+.mono { font-family: 'JetBrains Mono', monospace; }
+
+/* hazard stripes */
+.hazard {
+  background: repeating-linear-gradient( -45deg, #FFD12E 0 14px, #111418 14px 28px );
+}
+.hazard-sm {
+  background: repeating-linear-gradient( -45deg, #FFD12E 0 8px, #0A0F14 8px 16px );
+}
+
+.scanlines::before{
+  content:"";
+  position:absolute; inset:0;
+  background: repeating-linear-gradient(transparent 0 2px, rgba(0,255,194,0.04) 2px 3px);
+  pointer-events:none;
+  mix-blend-mode: screen;
+}
+
+::-webkit-scrollbar{ width:6px; height:6px; }
+::-webkit-scrollbar-track{ background: #0A0F14; }
+::-webkit-scrollbar-thumb{ background:#1e2d3d; border-radius:999px; }
+::-webkit-scrollbar-thumb:hover{ background:#254057; }
+
+button{ cursor:pointer; }
+button:disabled{ cursor:not-allowed; }
